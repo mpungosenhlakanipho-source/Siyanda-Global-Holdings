@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Admin – Product Dashboard</h2>
+
+<div class="card">
+  <h3>Add / Edit Product</h3>
+
+  <input type="hidden" id="editIndex">
+
+  <input type="text" id="name" placeholder="Product name">
+  <input type="text" id="price" placeholder="Price (R)">
+  <input type="text" id="category" placeholder="Category">
+
+  <input type="file" id="imageUpload" accept="image/*">
+  <img id="preview" width="150">
+
+  <button onclick="saveProduct()">Save Product</button>
+</div>
+
+<h3>All Products</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Image</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Category</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="productTable"></tbody>
+</table>
+
+<script src="admin.js"></script>
+</body>
+</html>
